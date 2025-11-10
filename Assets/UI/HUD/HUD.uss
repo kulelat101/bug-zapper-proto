@@ -1,0 +1,6 @@
+#zapCooldown {
+    width: 200px;
+    height: 20px;
+    background-color: #222;
+    color: #00f;
+}

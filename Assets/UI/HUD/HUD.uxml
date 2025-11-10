@@ -1,0 +1,4 @@
+<ui:VisualElement name="root" style="flex-direction: column; align-items: center;">
+    <ui:Label name="weaponName" text="Weapon Name" />
+    <ui:ProgressBar name="zapCooldown" value="0" high-value="1" />
+</ui:VisualElement>
